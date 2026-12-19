@@ -17,7 +17,8 @@
     "node-red",
     "iiot"
   ],
-  "license": "MIT",
+  "private": true,
+  "license": "UNLICENSED",
   "dependencies": {
     "mqtt": "^5.0.0"
   }
