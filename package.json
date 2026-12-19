@@ -1,0 +1,24 @@
+{
+  "name": "kuka-krl-digital-twin-bridge",
+  "version": "1.0.0",
+  "description": "Fault-tolerant ('No Crash') KUKA KRL-to-IR v1.0 parser and bi-directional MQTT/Node-RED Digital Twin bridge",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "kuka",
+    "krl",
+    "robotics",
+    "digital-twin",
+    "mqtt",
+    "node-red",
+    "iiot"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "mqtt": "^5.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+; Synthetic KUKA KRL Pick-and-Place Program (Demo)
+PTP {X 0.0, Y 0.0, Z 500.0} ; Safe home position
+LIN {X 125.5, Y -40.25, Z 300.0} ; Approach pick point
+LIN {X 125.5, Y -40.25, Z 120.0, A 90.0, B 0.0, C -180.0} ; Pick with orientation
+
+; Deliberate malformed lines to verify "No Crash" handling
+LIN {X 100, Y INVALID, Z 200}
+UNKNOWN_CMD {X 1, Y 2, Z 3}
+
+LIN {X 250.0, Y 110.5, Z 300.0} ; Place target
