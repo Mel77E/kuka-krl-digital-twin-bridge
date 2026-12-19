@@ -66,8 +66,9 @@ Node-RED will be available at `http://localhost:1880` and Mosquitto at `mqtt://l
 All motion coordinates and KRL programs in `examples/sample.src` are synthetic test sequences created for simulation and verification.
 
 ---
-
 ---
 
 *Disclaimer: All KRL motion programs, pose trajectories, MQTT payloads, and digital twin configurations in this repository are fully synthetic and developed independently for demonstration purposes based on publicly available KRL syntax. KUKA and KRL are trademarks of their respective owners; this project is an independent portfolio implementation and is not affiliated with or endorsed by KUKA.*
+
 *Copyright (c) 2026 Melda Elmas. All rights reserved. Published for technical evaluation and portfolio review.*
+
